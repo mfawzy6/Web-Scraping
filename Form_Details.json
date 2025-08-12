@@ -1,0 +1,22 @@
+[
+    {
+        "name": "username",
+        "type": "text",
+        "default_value": ""
+    },
+    {
+        "name": "password",
+        "type": "password",
+        "default_value": ""
+    },
+    {
+        "name": "terms",
+        "type": "checkbox",
+        "default_value": ""
+    },
+    {
+        "name": "",
+        "type": "submit",
+        "default_value": "Submit"
+    }
+]
